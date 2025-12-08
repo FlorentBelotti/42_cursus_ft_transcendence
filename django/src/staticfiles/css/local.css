@@ -1,0 +1,16 @@
+body{
+    padding: 80px 40px 10px 40px;
+	background-color: #171717;
+}
+
+.pong-div{
+	padding-top: 100px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+canvas{
+	border: solid 1px #333;
+	border-radius: 20px;
+}

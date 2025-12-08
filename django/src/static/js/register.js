@@ -39,7 +39,7 @@ function registerFormEvent() {
 		const registerFormData = new FormData(event.target);
 
 		try {
-			const response = await fetch('https://pong.ovh/register/', {
+			const response = await fetch('/register/', {
 				method: "POST",
 				body: registerFormData,
 				headers: {
