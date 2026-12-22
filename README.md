@@ -145,7 +145,7 @@ ft_transcendence is the last project of the 42 common core: a website where user
 <h4>Usage</h4>
 <ul>
     <li>Create a <code>.env</code> file at the root (database, 42 OAuth keys, SMTP account for the 2FA emails, pgAdmin and Grafana credentials); it is not part of the repository.</li>
-    <li>Run an autonomous container provided by Docker: <code>docker-compose up --build</code>. The monitoring services are described separately in <code>docker-compose-monitoring.yml</code>.</li>
+    <li>Start the stack with both Compose files: <code>docker-compose -f docker-compose.yml -f docker-compose-monitoring.yml up --build</code>. The <code>nginx</code> service depends on pgAdmin, Grafana and Prometheus, which are defined in <code>docker-compose-monitoring.yml</code>, so <code>docker-compose.yml</code> cannot start on its own.</li>
     <li>The Nginx and Certbot configurations target the <code>pong.ovh</code> domain used for the evaluation; they must be adapted to run elsewhere.</li>
     <li>Refer to page 6 of the subject (<code>ft_transcendence_subject.pdf</code>) to prepare for evaluation.</li>
 </ul>
